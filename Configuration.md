@@ -30,7 +30,7 @@ If true, the game window will always be centered on the current monitor.
 window_posx=100
 window_posy=100
 ```
-The x/y-coordinate of the top-left corner of the game window on current monitor.  
+The x/y-coordinate of the top-left corner of the game window on desktop.  
 &nbsp;
 
 ```ini
