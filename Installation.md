@@ -17,4 +17,4 @@ Open `d2gl.ini` file and set `load_dlls_late` like below.
 ```ini
 load_dlls_late=SGD2FreeRes.dll
 ```
-If file not exist run game once it will create `d2gl.ini`.
+If `d2gl.ini` is not exist run game once it will create one.
