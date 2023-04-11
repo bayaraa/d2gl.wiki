@@ -5,3 +5,4 @@ Diablo 2 LoD: ``1.09d``, ``1.10f``, ``1.11``, ``1.11b``, ``1.12a``, ``1.13c``, `
 - Plugy (14.0.3)
 - Basemod (1.1.3.9)
 - BH Maphack (1.9.9)
+- D2SE by **rnd2k**'s fork ([https://github.com/rnd2k/d2gl](https://github.com/rnd2k/d2gl))
