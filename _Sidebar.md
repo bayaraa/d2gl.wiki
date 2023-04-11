@@ -1,0 +1,3 @@
+- [Home](https://github.com/bayaraa/d2gl/wiki)
+- [Installation](https://github.com/bayaraa/d2gl/wiki/Installation)
+- [Configuration](https://github.com/bayaraa/d2gl/wiki/Configuration)
