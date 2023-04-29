@@ -110,7 +110,7 @@ bloom_gamma=1.000
 ```
 If true, a bloom effect will be applied to the post's graphics.
 `bloom_exposure`: The exposure of the bloom effect.
-`bloom_gamma`: The gamma value of the bloom effect.
+`bloom_gamma`: The gamma value of the bloom effect. 
 &nbsp;
 
 ```ini
