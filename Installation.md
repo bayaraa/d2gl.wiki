@@ -8,7 +8,8 @@ Disable all compatibility mode if you enabled on Game.exe and Diablo II.exe.
 Run Game.exe without any flag will open game in DDraw mode (except 1.14d).  
 Run Game.exe with `-3dfx` flag will open game in Glide mode (don't use ``-w`` flag).  
 `Ctrl+O` (O as a letter) brings option menu and almost every setting can be changed directly in-game.  
-See setting detail [Configuration](https://github.com/bayaraa/d2gl/wiki/Configuration).
+See setting detail [Configuration](https://github.com/bayaraa/d2gl/wiki/Configuration).  
+&nbsp;
 
 ## Widescreen
 
@@ -17,4 +18,11 @@ Open `d2gl.ini` file and set `load_dlls_late` like below.
 ```ini
 load_dlls_late=SGD2FreeRes.dll
 ```
-If `d2gl.ini` is not exist run game once it will create one.
+If `d2gl.ini` is not exist run game once it will create one.  
+&nbsp;
+
+## Command Line Parameters
+
+- `-3dfx` : game will run on glide wrapper (glide3x.dll).
+- `-log` : game will create `d2gl.log` file (general D2GL log, *might have performance impact*).
+- `-config [file name]` : D2GL will use or create `d2gl_[file name].ini` (useful if you run multiple instance with game.exe).
