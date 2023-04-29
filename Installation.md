@@ -25,4 +25,4 @@ If `d2gl.ini` is not exist run game once it will create one.
 
 - `-3dfx` : game will run on glide wrapper (glide3x.dll).
 - `-log` : game will create `d2gl.log` file (general D2GL log, *might have performance impact*).
-- `-config [file name]` : D2GL will use or create `d2gl_[file name].ini` (useful if you run multiple instance with game.exe).
+- `-config [file name]` : D2GL will use or create `d2gl_[file name].ini` (useful if you run multiple instance with same game.exe).
