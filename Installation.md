@@ -12,7 +12,7 @@ See setting detail [Configuration](https://github.com/bayaraa/d2gl/wiki/Configur
 
 ## Widescreen
 
-If you want to play in widescreen (with SGD2FreeRes) custom SGD2FreeRes is included in zip file.  
+If you want to play in widescreen D2GL compatible with [SGD2FreeRes](https://github.com/mir-diablo-ii-tools/SlashGaming-Diablo-II-Free-Resolution).  
 Open `d2gl.ini` file and set `load_dlls_late` like below.
 ```ini
 load_dlls_late=SGD2FreeRes.dll
