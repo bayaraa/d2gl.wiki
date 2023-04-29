@@ -5,6 +5,7 @@ Diablo 2 LoD: ``1.09d``, ``1.10f``, ``1.11``, ``1.11b``, ``1.12a``, ``1.13c``, `
 Currently HD Text only support **English**. Other languages planned.
 
 ## Other Mods
+- SGD2FreeRes (3.0.4.0)
 - Plugy (14.0.3)
 - Basemod (1.1.3.9)
 - BH Maphack (1.9.9)
