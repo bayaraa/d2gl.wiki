@@ -111,6 +111,13 @@ bloom_gamma=1.000
 If true, a bloom effect will be applied to the post's graphics.
 `bloom_exposure`: The exposure of the bloom effect.
 `bloom_gamma`: The gamma value of the bloom effect.
+&nbsp;
+
+```ini
+stretched_horizontal=true
+stretched_vertical=true
+```
+Stretch viewport to window size (no top/bottom or left/right black bars).
 
 &nbsp;
 
@@ -177,7 +184,7 @@ If true, an FPS counter will be displayed in the bottom center of the screen.
 &nbsp;
 
 ```ini
-no_cursor_lock=true
+unlock_cursor=true
 ```
 If true, the cursor will not be locked within the game window.
 
