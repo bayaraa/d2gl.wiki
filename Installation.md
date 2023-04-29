@@ -3,6 +3,7 @@
 ---
 
 Download desired version from [Releases](https://github.com/bayaraa/d2gl/releases) and extract into Diablo 2's installation folder.  
+D2 `1.14d` dropped software rendering. So don't put ddraw.dll into game folder.  
 Disable all compatibility mode if you enabled on Game.exe and Diablo II.exe.  
 
 Run Game.exe without any flag will open game in DDraw mode (except 1.14d).  
