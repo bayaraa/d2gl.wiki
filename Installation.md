@@ -20,7 +20,6 @@ Open `d2gl.ini` file and set `load_dlls_late` like below.
 load_dlls_late=SGD2FreeRes.dll
 ```
 If `d2gl.ini` is not exist run game once it will create one.  
-&nbsp;
 
 Add desired resolution to `SGD2FreeResolution.json`.  
 If `SGD2FreeResolution.json` is not exist run game once it will create one.  
