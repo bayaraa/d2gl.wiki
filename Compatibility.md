@@ -15,7 +15,7 @@ Currently HD Text fully supports:
 - **Russian**
 
 Basically languages that uses latin letters area supported automatically.  
-But i can't find ***Portuguese** D2 original files. There for esc menu text won't rendered HD in ***Portuguese**.  
+But i can't find ***Portuguese** D2 original files. Therefore esc menu text won't rendered HD in ***Portuguese**.  
 ***Japanese** or ***Chinese** might require additional glyphes on modded version of D2.
 
 ## Other Mods
