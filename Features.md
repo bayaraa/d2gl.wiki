@@ -12,7 +12,7 @@ Following steps to add custom font to D2GL's HD Text.
   - `gen.py`: this is python script you have to run to create multiple atlases once (needs python installed).
 - Download desired font from somewhere and put into `C:\HDText\fonts\` folder.
 - Open windows terminal and go to `C:\HDText\` folder.
-  - Run `python atlas_gen.py charset\latin_cyrillic.txt fonts\Arial.ttf`
+  - Run `python gen.py charset\latin_cyrillic.txt fonts\Arial.ttf`
 - Atlas directory is `assets\atlases\` in **data** folder of your D2 (if you open `d2gl.mpq` you will see).  
   Create direcory (ex: `FontABC`) in this location and copy all files from `C:\HDText\export\` to `FontABC\` directory.
 - Now time to adjustments. Put one of these config files into `assets\atlases\`.
