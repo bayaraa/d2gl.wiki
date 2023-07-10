@@ -5,7 +5,7 @@ Following steps to add custom font to D2GL's HD Text.
 
 - Download [HDText.zip](https://github.com/bayaraa/d2gl/files/11998412/HDText.zip) and extract somewhere (for reference extracted into `C:\`).  
   Inside zip:
-  - `export\`: generated atlases and glyph data will save in this folder.
+  - `export\`: generated atlases and glyph data will saved in this folder.
   - `charset\`: charset files that required to create font atlas.
   - `fonts\`: this just reference folder for fonts.
   - `gen.exe`: Chlumsky's [msdf-atlas-gen](https://github.com/Chlumsky/msdf-atlas-gen) executable. This is actual atlas generation tool.
