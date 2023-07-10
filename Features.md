@@ -1,3 +1,3 @@
-## HD Text
+# HD Text
 
 WIP
