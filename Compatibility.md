@@ -2,7 +2,21 @@
 Diablo 2 LoD: ``1.09d``, ``1.10f``, ``1.11``, ``1.11b``, ``1.12a``, ``1.13c``, ``1.13d``, ``1.14d``.
 
 ## Language
-Currently HD Text only support **English**. Other languages planned.
+Currently HD Text fully supports:
+- **English**
+- **Spanish**
+- **German**
+- **French**
+- **Italian**
+- **Japanese**
+- **Korean**
+- **Chinese**
+- **Polish**
+- **Russian**
+
+Basically languages that uses latin letters area supported automatically.  
+But i can't find ***Portuguese** D2 original files. There for esc menu text won't rendered HD in ***Portuguese**.  
+***Japanese** or ***Chinese** might require additional glyphes on modded version of D2.
 
 ## Other Mods
 - SGD2FreeRes (3.0.4.0)
