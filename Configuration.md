@@ -134,7 +134,7 @@ If true, a high-definition cursor will be used.
 ```ini
 hd_text=true
 ```
-If true, in-game text will be rendered in high-definition. (requires `hd_cursor` option enabled)  
+If true, in-game text will be rendered in high-definition.  
 &nbsp;
 <s>
 ```ini
@@ -142,7 +142,7 @@ hd_orbs=true
 hd_orbs_centered=true
 ```
 If true, the life and mana orbs will be rendered in high-definition.
-`hd_orbs_centered`: The life and mana orbs will be centered on the screen. (requires `hd_cursor` option enabled)
+`hd_orbs_centered`: The life and mana orbs will be centered on the screen.
 </s>**This feature is not implemented yet!**  
 &nbsp;
 
@@ -156,7 +156,7 @@ If true, a mini-map widget will be displayed on top right corner.
 `mini_map_text_over`: Text on the mini-map will be displayed over the map image.
 `mini_map_width`: The width of the mini-map widget.
 `mini_map_height`: The height of the mini-map widget.
-(only available in **glide** mode, requires `hd_cursor` option enabled)  
+(only available in **glide** mode)  
 &nbsp;
 
 ```ini
