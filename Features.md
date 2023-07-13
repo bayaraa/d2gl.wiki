@@ -16,12 +16,12 @@ Following steps to add custom font to D2GL's HD Text.
 - Atlas directory is `assets\atlases\` in **data** folder of your D2 (if you open `d2gl.mpq` you will see).  
   Create direcory (ex: `FontABC`) in this location and copy all files from `C:\HDText\export\` to `FontABC\` directory.
 - Now time to adjustments. Put one of these config files into `assets\atlases\`.
-  - [jpn.txt](https://github.com/bayaraa/d2gl/files/11998692/jpn.txt) for japanese.
-  - [kor.txt](https://github.com/bayaraa/d2gl/files/11998693/kor.txt) for korean.
-  - [chi.txt](https://github.com/bayaraa/d2gl/files/11998690/chi.txt) for chinese.
-  - [pol.txt](https://github.com/bayaraa/d2gl/files/11998694/pol.txt) for polish.
-  - [rus.txt](https://github.com/bayaraa/d2gl/files/11998689/rus.txt) for russian.
-  - [default.txt](https://github.com/bayaraa/d2gl/files/11998691/default.txt) for any other languages.  
+  - [jpn.txt](https://github.com/bayaraa/d2gl/files/12038734/jpn.txt) for japanese.
+  - [kor.txt](https://github.com/bayaraa/d2gl/files/12038735/kor.txt) for korean.
+  - [chi.txt](https://github.com/bayaraa/d2gl/files/12038738/chi.txt) for chinese.
+  - [pol.txt](https://github.com/bayaraa/d2gl/files/12038736/pol.txt) for polish.
+  - [rus.txt](https://github.com/bayaraa/d2gl/files/12038737/rus.txt) for russian.
+  - [default.txt](https://github.com/bayaraa/d2gl/files/12038739/default.txt) for any other languages.  
 - Then start editing config file. File structure:  
   `Font ID | Size | Weight | Letter spacing | Line height | Shadow intensity | Offset X | Offset Y | Font Name`
   - First change font names (last part of each line) then save.  
