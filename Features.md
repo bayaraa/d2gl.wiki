@@ -23,7 +23,7 @@ Following steps to add custom font to D2GL's HD Text.
   - [rus.txt](https://github.com/bayaraa/d2gl/files/12038737/rus.txt) for russian.
   - [default.txt](https://github.com/bayaraa/d2gl/files/12038739/default.txt) for any other languages.  
 - Then start editing config file. File structure:  
-  `Font ID | Font Name | Size | Weight | Letter spacing | Line height | Shadow intensity | Offset X | Offset Y | Symbol offset`
+  `FontID | FontName | Size | Weight | LetterSpacing | LineHeight | ShadowIntensity | OffsetX | OffsetY | SymbolOffset`
   - First change font names (last part of each line) then save.  
     `0 | FontABC | 10.800 | 1.081 | 0.102 | 1.420 | 0.400 | 0.050 | -0.280 | 0.000`  
   - Second change other parts. Except font name you can change each part by hand.  
