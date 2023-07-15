@@ -59,7 +59,7 @@ Following steps to add custom font to D2GL's HD Text.
 | 22 | Unused: For future reference (Custom) |
 
 ### HD Text Symbols
-Symbols use google's `NotoSymbol` font. Atlas generation is same as font atlas generation.
+Symbols use google's `Noto Sans Symbol` font. Atlas generation is same as font atlas generation.
 Added column(last column `SymbolOffset`) in font config file that can adjust symbol's Y coordinate of offset.
 Because it uses different font that might need additional adjustment.
 Followint symbols can be used in HD text: 
