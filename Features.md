@@ -3,7 +3,7 @@
 Switch all text parts in game to high-definition texts. Since version 1.2.0 you can load your custom created font atlases.  
 Following steps to add custom font to D2GL's HD Text.
 
-- Download [HDText.zip](https://github.com/bayaraa/d2gl/files/12038722/HDText.zip) and extract somewhere (for reference extracted into `C:\`).  
+- Download [HDText.zip](https://github.com/bayaraa/d2gl/files/12060859/HDText.zip) and extract somewhere (for reference extracted into `C:\`).  
   Inside zip:
   - `export\`: generated atlases and glyph data will saved in this folder.
   - `charset\`: charset files that required to create font atlas.
@@ -23,9 +23,9 @@ Following steps to add custom font to D2GL's HD Text.
   - [rus.txt](https://github.com/bayaraa/d2gl/files/12038737/rus.txt) for russian.
   - [default.txt](https://github.com/bayaraa/d2gl/files/12038739/default.txt) for any other languages.  
 - Then start editing config file. File structure:  
-  `Font ID | Size | Weight | Letter spacing | Line height | Shadow intensity | Offset X | Offset Y | Font Name`
+  `Font ID | Font Name | Size | Weight | Letter spacing | Line height | Shadow intensity | Offset X | Offset Y | Symbol offset`
   - First change font names (last part of each line) then save.  
-    `0 | 10.800 | 1.081 | 0.102 | 1.420 | 0.400 | 0.050 | -0.280 | FontABC`  
+    `0 | FontABC | 10.800 | 1.081 | 0.102 | 1.420 | 0.400 | 0.050 | -0.280 | 0.000`  
   - Second change other parts. Except font name you can change each part by hand.  
     But i created custom build of D2GL can help adjusting font. Put `glide3x.dll` into D2 folder from zip archive.  
     Run game with usual `-3dfx` and open option (`CTRL+O`) you can see additional tab `HD Text`.  
