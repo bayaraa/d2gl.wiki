@@ -1,4 +1,4 @@
-# HD Text Feature
+# HD Text
 
 Switch all text parts in game to high-definition texts. Since version 1.2.0 you can load your custom created font atlases.  
 Following steps to add custom font to D2GL's HD Text.
