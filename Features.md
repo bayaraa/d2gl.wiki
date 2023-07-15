@@ -74,4 +74,10 @@ Followint symbols can be used in HD text:
 ❶❷❸❹❺❻❼❽❾❿➀➁➂➃➄➅➆➇➈➉➊➋➌➍➎➏➐➑➒➓⤡⤢
 ```
 ![sym](https://github.com/bayaraa/d2gl/assets/2043880/29a0bd35-c0d7-4521-899d-4c58ccd3fd02)
-Symbols don't work with BH.dll (map hack) unless made changes in BH source.
+Ex: String TBL edited for horadric cube:  
+![1](https://github.com/bayaraa/d2gl/assets/2043880/6bb37157-6604-4804-b6aa-1afbf5a760bc)
+
+
+** Symbols don't work with BH.dll (map hack) unless made changes in BH source.
+
+
