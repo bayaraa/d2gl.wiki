@@ -34,6 +34,12 @@ The x/y-coordinate of the top-left corner of the game window on desktop.
 &nbsp;
 
 ```ini
+auto_minimize=true
+```
+If true, full screen window automatically minimize when lose focus (aka alt-tab/hit win button etc).  
+&nbsp;
+
+```ini
 dark_mode=true
 ```
 If true, the game window will have a dark style title bar.  
@@ -175,6 +181,12 @@ If true, the game's intro videos will be skipped.
 no_pickup=true
 ```
 If true, enable /nopickup option (can't click dropped items unless click `alt` key) on launch. (excluding 1.09d)  
+&nbsp;
+
+```ini
+show_item_quantity=true
+```
+If true, Show item quantity on bottom left corner of icon.  
 &nbsp;
 
 ```ini
