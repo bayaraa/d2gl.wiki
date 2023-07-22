@@ -34,6 +34,12 @@ The x/y-coordinate of the top-left corner of the game window on desktop.
 &nbsp;
 
 ```ini
+unlock_cursor=true
+```
+If true, the cursor will not be locked within the game window.  
+&nbsp;
+
+```ini
 auto_minimize=true
 ```
 If true, full screen window automatically minimize when lose focus (aka alt-tab/hit win button etc).  
@@ -71,17 +77,9 @@ This section contains settings related to the game's graphics.
 &nbsp;
 
 ```ini
-shader=2
+shader_preset=fsr\fsr.slangp
 ```
-The LibRetro's upscale shaders to choose. Valid values are `0-6`. Currenty included following shaders.
-
-  0. simple-sharp-bilinear
-  1. xbr-lv2-noblend
-  2. xbrz-freescale
-  3. 2xbr-hybrid-v5-gamma
-  4. aa-shader-4.0
-  5. advanced-aa
-  6. catmull-rom  
+Multi-Pass shader system using [RetroArch](https://github.com/libretro/slang-shaders)'s upscale shader preset files (.slangp).  
 &nbsp;
 
 ```ini
@@ -190,15 +188,15 @@ If true, Show item quantity on bottom left corner of icon.
 &nbsp;
 
 ```ini
-show_fps=true
+show_monster_res=true
 ```
-If true, an FPS counter will be displayed in the bottom center of the screen.  
+If true, Show monster resistances on above HP bar.  
 &nbsp;
 
 ```ini
-unlock_cursor=true
+show_fps=true
 ```
-If true, the cursor will not be locked within the game window.
+If true, an FPS counter will be displayed in the bottom center of the screen.
 
 &nbsp;
 
