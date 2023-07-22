@@ -1,5 +1,3 @@
-# HD Text
-
 Switch all text parts in game to high-definition texts. Since version 1.2.0 you can load your custom created font atlases.  
 Following steps to add custom font to D2GL's HD Text.
 
@@ -58,7 +56,7 @@ Following steps to add custom font to D2GL's HD Text.
 | 21 | Unused: For future reference (Custom) |
 | 22 | Unused: For future reference (Custom) |
 
-### HD Text Symbols
+## HD Text Symbols
 Symbols use google's `Noto Sans Symbol` font. Atlas generation is same as font atlas generation.
 Added column(last column `SymbolOffset`) in font config file that can adjust symbol's Y coordinate of offset.
 Because it uses different font that might need additional adjustment.
@@ -79,5 +77,3 @@ Ex: String TBL edited for horadric cube:
 
 
 ** Symbols don't work with BH.dll (map hack) unless made changes in BH source to support utf16 texts.
-
-
