@@ -29,7 +29,7 @@ Following steps to add custom font to D2GL's HD Text.
     Run game with usual `-3dfx` and open option (`CTRL+O`) you can see additional tab `HD Text`.  
     Adjust each font and copy text and save into font config file.
 
-### HD Text Font IDs
+## HD Text Font IDs
 | Font ID | Description |
 |---|---|
 |  0 | Character life/mana/stamina texts on stats panel |
