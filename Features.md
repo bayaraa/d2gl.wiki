@@ -16,12 +16,12 @@ Following steps to add custom font to D2GL's HD Text.
 - Atlas directory is `assets\atlases\` in **data** folder of your D2 (if you open `d2gl.mpq` you will see).  
   Create direcory (ex: `FontABC`) in this location and copy all files from `C:\HDText\export\` to `FontABC\` directory.
 - Now time to adjustments. Put one of these config files into `assets\atlases\`.
-  - [jpn.txt](https://github.com/bayaraa/d2gl/files/12060930/jpn.txt) for japanese.
-  - [kor.txt](https://github.com/bayaraa/d2gl/files/12060931/kor.txt) for korean.
-  - [chi.txt](https://github.com/bayaraa/d2gl/files/12060934/chi.txt) for chinese.
-  - [pol.txt](https://github.com/bayaraa/d2gl/files/12060932/pol.txt) for polish.
-  - [rus.txt](https://github.com/bayaraa/d2gl/files/12060933/rus.txt) for russian.
-  - [default.txt](https://github.com/bayaraa/d2gl/files/12060936/default.txt) for any other languages.  
+  - [jpn.txt](https://github.com/bayaraa/d2gl/files/12135805/jpn.txt) for japanese.
+  - [kor.txt](https://github.com/bayaraa/d2gl/files/12135806/kor.txt) for korean.
+  - [chi.txt](https://github.com/bayaraa/d2gl/files/12135809/chi.txt) for chinese.
+  - [pol.txt](https://github.com/bayaraa/d2gl/files/12135807/pol.txt) for polish.
+  - [rus.txt](https://github.com/bayaraa/d2gl/files/12135808/rus.txt) for russian.
+  - [default.txt](https://github.com/bayaraa/d2gl/files/12135810/default.txt) for any other languages.  
 - Then start editing config file. File structure:  
   `ID | FontName | Size | Weight | LetterSpacing | LineHeight | ShadowIntensity | OffsetX | OffsetY | SymbolOffset`
   - First change font names (last part of each line) then save.  
@@ -54,7 +54,7 @@ Following steps to add custom font to D2GL's HD Text.
 | 17 | Level/Class text on char selection screen (Custom) |
 | 18 | Level Entry text (Custom) |
 | 19 | Minimap first line text/clock/fps counter (Custom) |
-| 20 | Unused: For future reference (Custom) |
+| 20 | Monster resistances text on hp bar (Custom) |
 | 21 | Unused: For future reference (Custom) |
 | 22 | Unused: For future reference (Custom) |
 
