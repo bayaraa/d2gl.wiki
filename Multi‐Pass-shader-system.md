@@ -1,0 +1,6 @@
+D2GL uses [RetroArch](https://github.com/libretro/slang-shaders)'s slang (for vulkan) shaders.  
+All included shaders are `data\shaders` folder in default archive (***d2gl.mpq***).  
+You can put extra shader presets (with shaders) in `data\shaders` folder d2's installation directory and run game with `-direct` argument.  
+
+**FSR 1.0** requires opengl version 4.2 or up.  
+If you are on MacOS (using wine) FSR with 2 passes will not work. Instead use single pass ***fsr-easu.slangp*** preset.
