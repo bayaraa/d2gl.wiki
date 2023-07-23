@@ -1,7 +1,7 @@
 Switch all text parts in game to high-definition texts. Since version 1.2.0 you can load your custom created font atlases.  
 Following steps to add custom font to D2GL's HD Text.
 
-- Download [HDText.zip](https://github.com/bayaraa/d2gl/files/12135830/HDText.zip) and extract somewhere (for reference extracted into `C:\`).  
+- Download [HDText.zip](https://github.com/bayaraa/d2gl/files/12138040/HDText.zip) and extract somewhere (for reference extracted into `C:\`).  
   Inside zip:
   - `export\`: generated atlases and glyph data will saved in this folder.
   - `charset\`: charset files that required to create font atlas.
@@ -17,7 +17,7 @@ Following steps to add custom font to D2GL's HD Text.
   - [jpn.txt](https://github.com/bayaraa/d2gl/files/12135805/jpn.txt) for japanese.
   - [kor.txt](https://github.com/bayaraa/d2gl/files/12135806/kor.txt) for korean.
   - [chi.txt](https://github.com/bayaraa/d2gl/files/12135809/chi.txt) for chinese.
-  - [pol.txt](https://github.com/bayaraa/d2gl/files/12135807/pol.txt) for polish.
+  - [pol.txt](https://github.com/bayaraa/d2gl/files/12138037/pol.txt) for polish.
   - [rus.txt](https://github.com/bayaraa/d2gl/files/12135808/rus.txt) for russian.
   - [default.txt](https://github.com/bayaraa/d2gl/files/12135810/default.txt) for any other languages.  
 - Then start editing config file. File structure:  
