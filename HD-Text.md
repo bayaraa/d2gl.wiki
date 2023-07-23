@@ -1,7 +1,7 @@
 Switch all text parts in game to high-definition texts. Since version 1.2.0 you can load your custom created font atlases.  
 Following steps to add custom font to D2GL's HD Text.
 
-- Download [HDText.zip](https://github.com/bayaraa/d2gl/files/12138040/HDText.zip) and extract somewhere (for reference extracted into `C:\`).  
+- Download [HDText.zip](https://github.com/bayaraa/d2gl/files/12138072/HDText.zip) and extract somewhere (for reference extracted into `C:\`).  
   Inside zip:
   - `export\`: generated atlases and glyph data will saved in this folder.
   - `charset\`: charset files that required to create font atlas.
