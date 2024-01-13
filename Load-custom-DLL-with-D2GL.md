@@ -13,4 +13,4 @@ Separate DLL name, calling convention and function name with colon.
 load_dlls_early=example1.dll:stdcall:function_name
 ```
 ** _there are 3 calling conventions you can use `cdecl` `stdcall` `fastcall`._  
-** _function must be without any parameter (void)._
+** _function must be parameterless (void)._
