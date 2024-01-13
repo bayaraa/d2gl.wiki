@@ -12,4 +12,5 @@ Separate DLL name, calling convention and function name with colon.
 ```ini
 load_dlls_early=example1.dll:stdcall:function_name
 ```
-there are 3 calling conventions you can use `cdecl` `stdcall` `fastcall`.
+** there are 3 calling conventions you can use `cdecl` `stdcall` `fastcall`.  
+** function must be without any parameter (void).
