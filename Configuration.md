@@ -229,4 +229,4 @@ load_dlls_early=example1.dll,example2.dll
 ```ini
 load_dlls_late=example1.dll,example2.dll
 ```
-[See detail](https://github.com/bayaraa/d2gl/wiki/Load-custom-DLL-with-D2GL).
+See [Load custom DLL with D2GL wiki](https://github.com/bayaraa/d2gl/wiki/Load-custom-DLL-with-D2GL).
