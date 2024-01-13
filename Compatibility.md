@@ -15,7 +15,6 @@ Currently HD Text fully supports:
 - **Russian**
 
 Basically languages that uses latin letters area supported automatically.  
-But i can't find ***Portuguese** D2 original files. Therefore esc menu text won't rendered HD in ***Portuguese**.  
 ***Japanese** or ***Chinese** might require additional glyphes on modded version of D2.
 
 ## Other Mods
@@ -23,4 +22,6 @@ But i can't find ***Portuguese** D2 original files. Therefore esc menu text won'
 - Plugy (14.0.3)
 - Basemod (1.1.3.9)
 - BH Maphack (1.9.9)
+- d2fps (1.0)
 - D2SE by **rnd2k**'s fork ([https://github.com/rnd2k/d2gl](https://github.com/rnd2k/d2gl))
+- MedianXL by **Pooquer**'s fork ([https://github.com/Pooquer/d2gl-mxl](https://github.com/Pooquer/d2gl-mxl))
