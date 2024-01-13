@@ -226,10 +226,7 @@ Frame latency (how many frames the CPU generates before rendering). Valid values
 ```ini
 load_dlls_early=example1.dll,example2.dll
 ```
-Comma-delimited DLLs to load early (right after glide3x.dll or ddraw.dll attached).  
-&nbsp;
-
 ```ini
 load_dlls_late=example1.dll,example2.dll
 ```
-Comma-delimited DLLs to load late (right after game window created).
+[See detail](https://github.com/bayaraa/d2gl/wiki/Load-custom-DLL-with-D2GL).
