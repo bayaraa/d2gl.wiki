@@ -38,4 +38,4 @@ Howto: download [d2fps](https://github.com/Jarcho/d2-rs) and extract into game f
 ```ini
 load_dlls_early=d2fps.dll:stdcall:_Init@0
 ```
-It's auto detect `d2fps` and disable D2GL's default frame limiter and motion prediction features.
+It will auto detect `d2fps` and disable D2GL's default frame limiter and motion prediction features.
